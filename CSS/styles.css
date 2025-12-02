@@ -1,2 +1,30 @@
-# LENGUAJES-WEB
-Sitio Web
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     font-family: Arial, Helvetica, sans-serif;
+     background-color: rgb(255, 255, 255);
+ }
+
+ .cabecera {
+     background-color: rgb(0, 0, 0);
+     color: aqua;
+     padding: 10px 0;
+     margin-bottom: 20px;
+ }
+
+ .contenedor-cabecera {
+     max-width: 1200px;
+     margin: 0 auto;
+     padding: o 20px;
+     display: flex;
+     justify-content: space-between;
+ }
+
+ .logo img {
+     height: 0;
+     display: block;
+ }
